@@ -1,0 +1,13 @@
+Nombres=["< class="'"ANA", "LUIS","DAN","ANA"]
+                       0      1     2    3
+FOR (I=0;)I<nOMBRES.LENGTH ;I ++}
+
+IF. I : +0
+
+Nombres=["< class="'"ANA", "LUIS","DAN","ANA"]
+LUN=NOMBRES..LENTHGTH-1
+                       0      1     2    3
+FOR (I=0;)I<nOMBRES.LENGTH ;I ++}
+
+IF. I : +0
+1..VALIDACIONDE CEDULA
